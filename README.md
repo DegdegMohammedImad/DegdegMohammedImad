@@ -11,7 +11,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/mohammed-imad-degdeg-737353345/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" height="30" width="40" /></a>&nbsp;
-<a href="[https://www.facebook.com/share/18ketMs9fQ/?mibextid=wwXIfr](https://www.facebook.com/mohammed.imad.320066/)" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>&nbsp;
+<a href="https://www.facebook.com/mohammed.imad.320066/" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40" /></a>&nbsp;
 <a href="https://www.instagram.com/__mohammed.__.imad__?igsh=MTE2aW5sczlxOXg3bQ%3D%3D&utm_source=qr" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40" /></a>
 </p>
 
